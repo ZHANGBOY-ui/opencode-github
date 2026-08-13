@@ -1,0 +1,32 @@
+# ----- OS / editor -----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ----- dependencies -----
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+bin/
+obj/
+target/
+
+# ----- build / output -----
+dist/
+build/
+out/
+*.log
+
+# ----- opencode secrets -----
+# 项目级配置若含真实 API key，请勿提交；用环境变量或单独管理
+.opencode.json
+.opencode.jsonc
